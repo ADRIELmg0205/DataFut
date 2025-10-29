@@ -1,4 +1,4 @@
-# ⚽ Football Data App
+# ⚽ DataFut
 
 Aplicação Next.js para consultar dados de futebol em tempo real usando a API do football-data.org.
 
@@ -48,13 +48,6 @@ Aplicação Next.js para consultar dados de futebol em tempo real usando a API d
 3. Copie sua API key
 4. Cole no arquivo `.env.local`
 
-## 📦 Deploy na Vercel
-
-A forma mais fácil de fazer deploy é usando a Vercel:
-
-1. Clique no botão "Publish" no v0
-2. Ou faça push para o GitHub e conecte com a Vercel
-3. Adicione a variável de ambiente `FOOTBALL_DATA_API_KEY` nas configurações do projeto
 
 ## 🎨 Tecnologias
 
