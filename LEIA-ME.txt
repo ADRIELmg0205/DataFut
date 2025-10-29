@@ -1,0 +1,9 @@
+Se não tiver instalado, necessário instalar Node e Next JS
+
+Comandos para rodar a aplicação localmente:
+npx shadcn@latest init
+npm install
+npm run dev
+
+Criar arquivo .env.local com a chave da api cadastrada no site https://www.football-data.org/ seguindo o seguinte exemplo:
+FOOTBALL_DATA_API_KEY=chave_aqui
